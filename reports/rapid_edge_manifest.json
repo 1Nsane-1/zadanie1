@@ -1,0 +1,16 @@
+{
+  "compiler_version": "GCC 12.2.0",
+  "cxx_flags": "-std=c++20 -O2 -Wall -Wextra -Wpedantic",
+  "dsl_sha256": "3529ebf52436a47e95d8294fd9a723dcde75e5b618cb5c3d0bc62c5b16a6ab25",
+  "git_commit_count": 0,
+  "git_head_sha": "63978e8c102a22bfe81a959c5fe872fcc7f1aef3",
+  "incremental": true,
+  "inserted_events": 0,
+  "issues_sha256": "c8a8d213b561a08c4c959b222d8134c08dd958d4d4c78af9371603a2a58de3b2",
+  "modules_sha256": "cada03736c5f30c2910b1aa26d3896316d8cbcab0e0e596d3943ad19683fdaa4",
+  "project_id": "rapid_edge",
+  "roles_sha256": "25b926c661e37b028f39659164957de938bb0d0cd3b88cae16de9633aac57e4e",
+  "run_id": "rapid_edge-1795766451911",
+  "timestamp_utc": "2026-11-27T08:00:51Z",
+  "total_events": 119
+}

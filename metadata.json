@@ -1,0 +1,6 @@
+{
+  "name": "ProcessWeaver",
+  "description": "Локальная система реконструкции процесса разработки, проверки соответствия To-Be DSL и what-if симуляций на C++20.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

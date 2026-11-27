@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "roles": [
+    {
+      "id": "ProductOwner",
+      "display_name": "Владелец продукта",
+      "responsibilities": ["IssueCreated", "IssueAssigned", "IssueClosed"],
+      "actors": ["o.ivanova", "k.petrov"]
+    },
+    {
+      "id": "Developer",
+      "display_name": "Разработчик",
+      "responsibilities": ["CommitPushed", "FixApplied", "TestsUpdated", "CIPassed"],
+      "actors": ["a.volkov", "d.sokolov", "n.orlov", "t.belov"]
+    },
+    {
+      "id": "Reviewer",
+      "display_name": "Ревьюер кода",
+      "responsibilities": ["ReviewRequested", "ReviewApproved", "ReviewRejected"],
+      "actors": ["e.morozova", "v.smirnov", "d.sokolov"]
+    },
+    {
+      "id": "ReleaseManager",
+      "display_name": "Релиз-менеджер",
+      "responsibilities": ["CIPassed", "ReleaseTagged", "Deployed"],
+      "actors": ["m.kuznetsova", "v.smirnov"]
+    }
+  ]
+}

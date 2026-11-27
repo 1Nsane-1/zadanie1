@@ -1,0 +1,11 @@
+{
+  "name": "processweaver",
+  "version-string": "1.0.0",
+  "description": "Local C++20 Process Mining & Conformance Checking system for Git and Issue exports",
+  "dependencies": [
+    "sqlite3",
+    "nlohmann-json",
+    "spdlog",
+    "gtest"
+  ]
+}

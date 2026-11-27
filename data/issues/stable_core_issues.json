@@ -1,0 +1,646 @@
+{
+  "project": "stable_core",
+  "exported_at": "2026-01-17T10:00:00+03:00",
+  "issues": [
+    {
+      "case_id": "SC-101",
+      "title": "Инициализация таблицы проводок",
+      "module": "BillingLedger",
+      "priority": "High",
+      "author": "a.volkov",
+      "reviewer": "e.morozova",
+      "created_at": "2026-01-02T10:00:00+03:00",
+      "updated_at": "2026-01-03T02:25:00+03:00",
+      "labels": [
+        "core",
+        "verified"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "o.ivanova",
+          "ts": "2026-01-02T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "o.ivanova",
+          "ts": "2026-01-02T12:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "a.volkov",
+          "ts": "2026-01-02T18:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-02T18:25:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-02T18:40:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "e.morozova",
+          "ts": "2026-01-02T22:10:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-03T00:10:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-03T01:25:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "o.ivanova",
+          "ts": "2026-01-03T02:25:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "SC-102",
+      "title": "Валидация JWT-токенов сессии",
+      "module": "AuthSecurity",
+      "priority": "High",
+      "author": "d.sokolov",
+      "reviewer": "v.smirnov",
+      "created_at": "2026-01-03T10:00:00+03:00",
+      "updated_at": "2026-01-04T02:25:00+03:00",
+      "labels": [
+        "core",
+        "verified"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "o.ivanova",
+          "ts": "2026-01-03T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "o.ivanova",
+          "ts": "2026-01-03T12:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "d.sokolov",
+          "ts": "2026-01-03T18:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "v.smirnov",
+          "ts": "2026-01-03T18:25:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-03T18:40:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "v.smirnov",
+          "ts": "2026-01-03T22:10:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-04T00:10:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-04T01:25:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "o.ivanova",
+          "ts": "2026-01-04T02:25:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "SC-103",
+      "title": "Идемпотентный ключ списания",
+      "module": "BillingLedger",
+      "priority": "High",
+      "author": "a.volkov",
+      "reviewer": "e.morozova",
+      "created_at": "2026-01-04T10:00:00+03:00",
+      "updated_at": "2026-01-05T09:45:00+03:00",
+      "labels": [
+        "core",
+        "rework"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "o.ivanova",
+          "ts": "2026-01-04T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "o.ivanova",
+          "ts": "2026-01-04T12:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "a.volkov",
+          "ts": "2026-01-04T18:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-04T18:25:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-04T18:40:00+03:00"
+        },
+        {
+          "activity": "ReviewRejected",
+          "actor": "e.morozova",
+          "ts": "2026-01-04T21:40:00+03:00"
+        },
+        {
+          "activity": "FixApplied",
+          "actor": "a.volkov",
+          "ts": "2026-01-05T01:40:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-05T02:00:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "e.morozova",
+          "ts": "2026-01-05T05:30:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-05T07:30:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-05T08:45:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "o.ivanova",
+          "ts": "2026-01-05T09:45:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "SC-104",
+      "title": "Маршрутизатор REST-шлюза v1",
+      "module": "ApiGateway",
+      "priority": "Medium",
+      "author": "n.orlov",
+      "reviewer": "v.smirnov",
+      "created_at": "2026-01-05T10:00:00+03:00",
+      "updated_at": "2026-01-06T02:25:00+03:00",
+      "labels": [
+        "core",
+        "verified"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "o.ivanova",
+          "ts": "2026-01-05T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "o.ivanova",
+          "ts": "2026-01-05T12:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "n.orlov",
+          "ts": "2026-01-05T18:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "v.smirnov",
+          "ts": "2026-01-05T18:25:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-05T18:40:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "v.smirnov",
+          "ts": "2026-01-05T22:10:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-06T00:10:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-06T01:25:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "o.ivanova",
+          "ts": "2026-01-06T02:25:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "SC-105",
+      "title": "Юнит-тесты сверки баланса",
+      "module": "BillingLedger",
+      "priority": "High",
+      "author": "a.volkov",
+      "reviewer": "e.morozova",
+      "created_at": "2026-01-06T10:00:00+03:00",
+      "updated_at": "2026-01-07T02:25:00+03:00",
+      "labels": [
+        "core",
+        "verified"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "o.ivanova",
+          "ts": "2026-01-06T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "o.ivanova",
+          "ts": "2026-01-06T12:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "a.volkov",
+          "ts": "2026-01-06T18:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-06T18:25:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-06T18:40:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "e.morozova",
+          "ts": "2026-01-06T22:10:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-07T00:10:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-07T01:25:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "o.ivanova",
+          "ts": "2026-01-07T02:25:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "SC-106",
+      "title": "Ротация ключей подписи",
+      "module": "AuthSecurity",
+      "priority": "High",
+      "author": "d.sokolov",
+      "reviewer": "e.morozova",
+      "created_at": "2026-01-07T10:00:00+03:00",
+      "updated_at": "2026-01-08T20:15:00+03:00",
+      "labels": [
+        "core",
+        "rework"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "o.ivanova",
+          "ts": "2026-01-07T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "o.ivanova",
+          "ts": "2026-01-07T12:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "d.sokolov",
+          "ts": "2026-01-07T18:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-07T18:25:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-07T18:40:00+03:00"
+        },
+        {
+          "activity": "ReviewRejected",
+          "actor": "e.morozova",
+          "ts": "2026-01-07T21:40:00+03:00"
+        },
+        {
+          "activity": "FixApplied",
+          "actor": "d.sokolov",
+          "ts": "2026-01-08T01:40:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-08T02:00:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "e.morozova",
+          "ts": "2026-01-08T16:00:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-08T18:00:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-08T19:15:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "o.ivanova",
+          "ts": "2026-01-08T20:15:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "SC-107",
+      "title": "Ограничитель частоты запросов",
+      "module": "ApiGateway",
+      "priority": "Medium",
+      "author": "n.orlov",
+      "reviewer": "v.smirnov",
+      "created_at": "2026-01-08T10:00:00+03:00",
+      "updated_at": "2026-01-09T02:25:00+03:00",
+      "labels": [
+        "core",
+        "verified"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "o.ivanova",
+          "ts": "2026-01-08T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "o.ivanova",
+          "ts": "2026-01-08T12:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "n.orlov",
+          "ts": "2026-01-08T18:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "v.smirnov",
+          "ts": "2026-01-08T18:25:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-08T18:40:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "v.smirnov",
+          "ts": "2026-01-08T22:10:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-09T00:10:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-09T01:25:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "o.ivanova",
+          "ts": "2026-01-09T02:25:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "SC-108",
+      "title": "Агрегация закрытия операционного дня",
+      "module": "BillingLedger",
+      "priority": "High",
+      "author": "a.volkov",
+      "reviewer": "v.smirnov",
+      "created_at": "2026-01-09T10:00:00+03:00",
+      "updated_at": "2026-01-10T02:25:00+03:00",
+      "labels": [
+        "core",
+        "verified"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "o.ivanova",
+          "ts": "2026-01-09T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "o.ivanova",
+          "ts": "2026-01-09T12:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "a.volkov",
+          "ts": "2026-01-09T18:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "v.smirnov",
+          "ts": "2026-01-09T18:25:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-09T18:40:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "v.smirnov",
+          "ts": "2026-01-09T22:10:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-10T00:10:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-10T01:25:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "o.ivanova",
+          "ts": "2026-01-10T02:25:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "SC-109",
+      "title": "Тесты ролевой модели доступа",
+      "module": "AuthSecurity",
+      "priority": "High",
+      "author": "d.sokolov",
+      "reviewer": "e.morozova",
+      "created_at": "2026-01-10T10:00:00+03:00",
+      "updated_at": "2026-01-11T02:25:00+03:00",
+      "labels": [
+        "core",
+        "verified"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "o.ivanova",
+          "ts": "2026-01-10T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "o.ivanova",
+          "ts": "2026-01-10T12:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "d.sokolov",
+          "ts": "2026-01-10T18:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-10T18:25:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-10T18:40:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "e.morozova",
+          "ts": "2026-01-10T22:10:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-11T00:10:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-11T01:25:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "o.ivanova",
+          "ts": "2026-01-11T02:25:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "SC-110",
+      "title": "Экспорт реестра транзакций",
+      "module": "ApiGateway",
+      "priority": "Medium",
+      "author": "n.orlov",
+      "reviewer": "e.morozova",
+      "created_at": "2026-01-11T10:00:00+03:00",
+      "updated_at": "2026-01-12T02:25:00+03:00",
+      "labels": [
+        "core",
+        "verified"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "o.ivanova",
+          "ts": "2026-01-11T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "o.ivanova",
+          "ts": "2026-01-11T12:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "n.orlov",
+          "ts": "2026-01-11T18:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-11T18:25:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-11T18:40:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "e.morozova",
+          "ts": "2026-01-11T22:10:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-12T00:10:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-12T01:25:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "o.ivanova",
+          "ts": "2026-01-12T02:25:00+03:00"
+        }
+      ]
+    }
+  ]
+}

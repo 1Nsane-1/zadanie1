@@ -1,0 +1,676 @@
+{
+  "project": "rapid_edge",
+  "exported_at": "2026-01-17T10:00:00+03:00",
+  "issues": [
+    {
+      "case_id": "RE-201",
+      "title": "Парсер бинарных кадров MQTT",
+      "module": "TelemetryIngest",
+      "priority": "Critical",
+      "author": "t.belov",
+      "reviewer": "t.belov",
+      "created_at": "2026-01-03T10:00:00+03:00",
+      "updated_at": "2026-01-04T00:20:00+03:00",
+      "labels": [
+        "iot",
+        "self_approve"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "k.petrov",
+          "ts": "2026-01-03T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "k.petrov",
+          "ts": "2026-01-03T13:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "t.belov",
+          "ts": "2026-01-03T21:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "t.belov",
+          "ts": "2026-01-03T21:15:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-03T21:30:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "t.belov",
+          "ts": "2026-01-03T21:35:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-03T22:35:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-03T23:20:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "k.petrov",
+          "ts": "2026-01-04T00:20:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "RE-202",
+      "title": "Буфер входящего потока UDP",
+      "module": "TelemetryIngest",
+      "priority": "Critical",
+      "author": "n.orlov",
+      "reviewer": "",
+      "created_at": "2026-01-04T10:00:00+03:00",
+      "updated_at": "2026-01-04T23:30:00+03:00",
+      "labels": [
+        "iot",
+        "skip_review_no_ci"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "k.petrov",
+          "ts": "2026-01-04T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "k.petrov",
+          "ts": "2026-01-04T13:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "n.orlov",
+          "ts": "2026-01-04T21:00:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "n.orlov",
+          "ts": "2026-01-04T22:00:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "n.orlov",
+          "ts": "2026-01-04T22:30:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "k.petrov",
+          "ts": "2026-01-04T23:30:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "RE-203",
+      "title": "Декодер телеметрии датчиков",
+      "module": "TelemetryIngest",
+      "priority": "Critical",
+      "author": "t.belov",
+      "reviewer": "v.smirnov",
+      "created_at": "2026-01-05T10:00:00+03:00",
+      "updated_at": "2026-01-08T09:30:00+03:00",
+      "labels": [
+        "iot",
+        "rework_storm"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "k.petrov",
+          "ts": "2026-01-05T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "k.petrov",
+          "ts": "2026-01-05T13:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "t.belov",
+          "ts": "2026-01-05T21:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "v.smirnov",
+          "ts": "2026-01-05T22:00:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-05T23:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRejected",
+          "actor": "v.smirnov",
+          "ts": "2026-01-06T05:00:00+03:00"
+        },
+        {
+          "activity": "FixApplied",
+          "actor": "t.belov",
+          "ts": "2026-01-06T10:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "v.smirnov",
+          "ts": "2026-01-06T10:30:00+03:00"
+        },
+        {
+          "activity": "ReviewRejected",
+          "actor": "v.smirnov",
+          "ts": "2026-01-06T16:30:00+03:00"
+        },
+        {
+          "activity": "FixApplied",
+          "actor": "t.belov",
+          "ts": "2026-01-06T21:30:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "v.smirnov",
+          "ts": "2026-01-06T22:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRejected",
+          "actor": "v.smirnov",
+          "ts": "2026-01-07T04:00:00+03:00"
+        },
+        {
+          "activity": "FixApplied",
+          "actor": "t.belov",
+          "ts": "2026-01-07T09:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "v.smirnov",
+          "ts": "2026-01-07T09:30:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "v.smirnov",
+          "ts": "2026-01-08T03:30:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-08T06:30:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-08T08:30:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "k.petrov",
+          "ts": "2026-01-08T09:30:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "RE-204",
+      "title": "Компрессор батчей в WAL",
+      "module": "StorageEngine",
+      "priority": "High",
+      "author": "a.volkov",
+      "reviewer": "e.morozova",
+      "created_at": "2026-01-06T10:00:00+03:00",
+      "updated_at": "2026-01-09T19:00:00+03:00",
+      "labels": [
+        "iot",
+        "sla_breach"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "k.petrov",
+          "ts": "2026-01-06T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "k.petrov",
+          "ts": "2026-01-06T13:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "a.volkov",
+          "ts": "2026-01-06T21:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-06T23:00:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-07T00:00:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "e.morozova",
+          "ts": "2026-01-08T09:00:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-09T13:00:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-09T17:00:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "k.petrov",
+          "ts": "2026-01-09T19:00:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "RE-205",
+      "title": "Экстренный хотфикс утечки памяти",
+      "module": "TelemetryIngest",
+      "priority": "Critical",
+      "author": "t.belov",
+      "reviewer": "",
+      "created_at": "2026-01-07T10:00:00+03:00",
+      "updated_at": "2026-01-07T23:30:00+03:00",
+      "labels": [
+        "iot",
+        "skip_review_no_ci"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "k.petrov",
+          "ts": "2026-01-07T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "k.petrov",
+          "ts": "2026-01-07T13:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "t.belov",
+          "ts": "2026-01-07T21:00:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "t.belov",
+          "ts": "2026-01-07T22:00:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "t.belov",
+          "ts": "2026-01-07T22:30:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "k.petrov",
+          "ts": "2026-01-07T23:30:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "RE-206",
+      "title": "CLI-диагностика очереди",
+      "module": "ApiGateway",
+      "priority": "High",
+      "author": "n.orlov",
+      "reviewer": "n.orlov",
+      "created_at": "2026-01-08T10:00:00+03:00",
+      "updated_at": "2026-01-09T00:20:00+03:00",
+      "labels": [
+        "iot",
+        "self_approve"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "k.petrov",
+          "ts": "2026-01-08T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "k.petrov",
+          "ts": "2026-01-08T13:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "n.orlov",
+          "ts": "2026-01-08T21:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "n.orlov",
+          "ts": "2026-01-08T21:15:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-08T21:30:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "n.orlov",
+          "ts": "2026-01-08T21:35:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-08T22:35:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-08T23:20:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "k.petrov",
+          "ts": "2026-01-09T00:20:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "RE-207",
+      "title": "Ротация сегментов хранилища",
+      "module": "StorageEngine",
+      "priority": "High",
+      "author": "a.volkov",
+      "reviewer": "v.smirnov",
+      "created_at": "2026-01-09T10:00:00+03:00",
+      "updated_at": "2026-01-10T17:00:00+03:00",
+      "labels": [
+        "iot",
+        "normal_slow"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "k.petrov",
+          "ts": "2026-01-09T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "k.petrov",
+          "ts": "2026-01-09T13:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "a.volkov",
+          "ts": "2026-01-09T21:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "v.smirnov",
+          "ts": "2026-01-09T22:00:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-09T23:00:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "v.smirnov",
+          "ts": "2026-01-10T13:00:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-10T15:00:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-10T16:00:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "k.petrov",
+          "ts": "2026-01-10T17:00:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "RE-208",
+      "title": "Фильтр аномалий телеметрии",
+      "module": "TelemetryIngest",
+      "priority": "Critical",
+      "author": "t.belov",
+      "reviewer": "e.morozova",
+      "created_at": "2026-01-10T10:00:00+03:00",
+      "updated_at": "2026-01-13T09:30:00+03:00",
+      "labels": [
+        "iot",
+        "rework_storm"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "k.petrov",
+          "ts": "2026-01-10T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "k.petrov",
+          "ts": "2026-01-10T13:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "t.belov",
+          "ts": "2026-01-10T21:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-10T22:00:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-10T23:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRejected",
+          "actor": "e.morozova",
+          "ts": "2026-01-11T05:00:00+03:00"
+        },
+        {
+          "activity": "FixApplied",
+          "actor": "t.belov",
+          "ts": "2026-01-11T10:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-11T10:30:00+03:00"
+        },
+        {
+          "activity": "ReviewRejected",
+          "actor": "e.morozova",
+          "ts": "2026-01-11T16:30:00+03:00"
+        },
+        {
+          "activity": "FixApplied",
+          "actor": "t.belov",
+          "ts": "2026-01-11T21:30:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-11T22:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRejected",
+          "actor": "e.morozova",
+          "ts": "2026-01-12T04:00:00+03:00"
+        },
+        {
+          "activity": "FixApplied",
+          "actor": "t.belov",
+          "ts": "2026-01-12T09:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-12T09:30:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "e.morozova",
+          "ts": "2026-01-13T03:30:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-13T06:30:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-13T08:30:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "k.petrov",
+          "ts": "2026-01-13T09:30:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "RE-209",
+      "title": "Интеграционные тесты парсера",
+      "module": "TestSuite",
+      "priority": "High",
+      "author": "n.orlov",
+      "reviewer": "v.smirnov",
+      "created_at": "2026-01-11T10:00:00+03:00",
+      "updated_at": "2026-01-12T07:00:00+03:00",
+      "labels": [
+        "iot",
+        "out_of_order_ci"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "k.petrov",
+          "ts": "2026-01-11T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "k.petrov",
+          "ts": "2026-01-11T13:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "n.orlov",
+          "ts": "2026-01-11T21:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "v.smirnov",
+          "ts": "2026-01-11T22:00:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "v.smirnov",
+          "ts": "2026-01-12T02:00:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-12T03:00:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-12T05:00:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-12T06:00:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "k.petrov",
+          "ts": "2026-01-12T07:00:00+03:00"
+        }
+      ]
+    },
+    {
+      "case_id": "RE-210",
+      "title": "Срочный патч десериализации",
+      "module": "TelemetryIngest",
+      "priority": "Critical",
+      "author": "t.belov",
+      "reviewer": "",
+      "created_at": "2026-01-12T10:00:00+03:00",
+      "updated_at": "2026-01-15T10:00:00+03:00",
+      "labels": [
+        "iot",
+        "unlinked_idle"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "k.petrov",
+          "ts": "2026-01-12T10:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "k.petrov",
+          "ts": "2026-01-14T06:00:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "t.belov",
+          "ts": "2026-01-14T14:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-14T15:00:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-14T16:00:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "e.morozova",
+          "ts": "2026-01-15T06:00:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-15T08:00:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-15T09:00:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "k.petrov",
+          "ts": "2026-01-15T10:00:00+03:00"
+        }
+      ]
+    }
+  ]
+}

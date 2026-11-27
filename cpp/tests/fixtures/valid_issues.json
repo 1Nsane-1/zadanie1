@@ -1,0 +1,64 @@
+{
+  "issues": [
+    {
+      "case_id": "FIX-1",
+      "title": "Fixture task 1",
+      "module": "BillingLedger",
+      "priority": "High",
+      "author": "a.volkov",
+      "reviewer": "e.morozova",
+      "created_at": "2026-01-10T12:00:00+03:00",
+      "updated_at": "2026-01-10T17:00:00+03:00",
+      "labels": [
+        "test"
+      ],
+      "transitions": [
+        {
+          "activity": "IssueCreated",
+          "actor": "o.ivanova",
+          "ts": "2026-01-10T12:00:00+03:00"
+        },
+        {
+          "activity": "IssueAssigned",
+          "actor": "o.ivanova",
+          "ts": "2026-01-10T12:30:00+03:00"
+        },
+        {
+          "activity": "CommitPushed",
+          "actor": "a.volkov",
+          "ts": "2026-01-10T13:00:00+03:00"
+        },
+        {
+          "activity": "ReviewRequested",
+          "actor": "e.morozova",
+          "ts": "2026-01-10T14:00:00+03:00"
+        },
+        {
+          "activity": "CIPassed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-10T14:15:00+03:00"
+        },
+        {
+          "activity": "ReviewApproved",
+          "actor": "e.morozova",
+          "ts": "2026-01-10T15:00:00+03:00"
+        },
+        {
+          "activity": "ReleaseTagged",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-10T16:00:00+03:00"
+        },
+        {
+          "activity": "Deployed",
+          "actor": "m.kuznetsova",
+          "ts": "2026-01-10T16:30:00+03:00"
+        },
+        {
+          "activity": "IssueClosed",
+          "actor": "o.ivanova",
+          "ts": "2026-01-10T17:00:00+03:00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+process "StandardDeliveryToBe" version "1.2" {
+  sla default_review_wait = 12h;
+  sla critical_module_review = 6h;
+  sla max_lead_time = 72h;
+  sla max_assignment_idle = 36h;
+  sla max_rework_cycles = 2;
+
+  role ProductOwner handles [IssueCreated, IssueAssigned, IssueClosed];
+  role Developer handles [CommitPushed, FixApplied, TestsUpdated];
+  role Reviewer handles [ReviewRequested, ReviewApproved, ReviewRejected];
+  role ReleaseManager handles [CIPassed, ReleaseTagged, Deployed];
+
+  stage IssueCreated -> IssueAssigned;
+  stage IssueAssigned -> CommitPushed;
+
+  parallel CommitPushed -> [ReviewRequested, CIPassed];
+
+  branch ReviewRequested -> {
+    when "approved" => ReviewApproved;
+    when "changes_requested" => FixApplied -> ReviewRequested;
+  }
+
+  join [ReviewApproved, CIPassed] -> ReleaseTagged;
+  stage ReleaseTagged -> Deployed;
+  stage Deployed -> IssueClosed;
+}

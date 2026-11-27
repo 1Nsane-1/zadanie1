@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "default_module": "PlatformCore",
+  "modules": [
+    {
+      "name": "BillingLedger",
+      "domain": "Финансовое ядро",
+      "critical": true,
+      "path_prefixes": ["src/ledger/", "include/ledger/"]
+    },
+    {
+      "name": "AuthSecurity",
+      "domain": "Аутентификация и доступ",
+      "critical": true,
+      "path_prefixes": ["src/auth/", "include/auth/"]
+    },
+    {
+      "name": "ApiGateway",
+      "domain": "Внешний шлюз API",
+      "critical": false,
+      "path_prefixes": ["src/api/", "src/cli/"]
+    },
+    {
+      "name": "TelemetryIngest",
+      "domain": "Потоковый приём данных",
+      "critical": true,
+      "path_prefixes": ["src/ingest/", "src/parser/"]
+    },
+    {
+      "name": "StorageEngine",
+      "domain": "Локальное хранилище",
+      "critical": false,
+      "path_prefixes": ["src/storage/"]
+    },
+    {
+      "name": "TestSuite",
+      "domain": "Верификация и тесты",
+      "critical": false,
+      "path_prefixes": ["tests/"]
+    }
+  ]
+}
